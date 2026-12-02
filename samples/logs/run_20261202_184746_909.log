@@ -1,0 +1,56 @@
+2026-12-02 18:47:46,910 | INFO    | [goal_received] Goal received: 'Research the latest developments in Agentic AI, identify the top three important developments, compare them, and generate a report with reliable source links.'
+2026-12-02 18:47:46,910 | INFO    | [goal_interpreted] Topic: Agentic AI | Expected output: Structured report with the top 3 findings, comparison of the findings, source links
+2026-12-02 18:47:46,910 | INFO    | [plan] Plan step 1: Understand the research topic: Agentic AI
+2026-12-02 18:47:46,910 | INFO    | [plan] Plan step 2: Search the web for: Agentic AI latest developments
+2026-12-02 18:47:46,910 | INFO    | [plan] Plan step 3: Search the web for: Agentic AI comparison
+2026-12-02 18:47:46,914 | INFO    | [plan] Plan step 4: Collect and validate the search results (remove duplicates)
+2026-12-02 18:47:46,914 | INFO    | [plan] Plan step 5: Run calculations on the collected results (source diversity, years mentioned)
+2026-12-02 18:47:46,914 | INFO    | [plan] Plan step 6: Analyze and summarize the top 3 findings and compare them
+2026-12-02 18:47:46,914 | INFO    | [plan] Plan step 7: Generate the structured research report
+2026-12-02 18:47:46,914 | INFO    | [plan] Plan step 8: Save the report as JSON and Markdown
+2026-12-02 18:47:46,914 | INFO    | [execution_started] Execution started
+2026-12-02 18:47:46,915 | INFO    | [task_status] Task 1 Running: Understand the research topic: Agentic AI
+2026-12-02 18:47:46,915 | INFO    | [task_status] Task 1 Completed: Understand the research topic: Agentic AI - Topic: Agentic AI
+2026-12-02 18:47:46,915 | INFO    | [task_status] Task 2 Running: Search the web for: Agentic AI latest developments
+2026-12-02 18:47:46,915 | INFO    | [tool_start] Tool call started: Web Search - Agentic AI latest developments (attempt 1 of 3)
+2026-12-02 18:47:54,767 | INFO    | [tool_success] Tool call successful: Web Search - Agentic AI latest developments (attempt 1)
+2026-12-02 18:47:54,767 | INFO    | [tool_update] Web Search: Success
+2026-12-02 18:47:54,768 | INFO    | [task_status] Task 2 Completed: Search the web for: Agentic AI latest developments - 5 results
+2026-12-02 18:47:54,768 | INFO    | [task_status] Task 3 Running: Search the web for: Agentic AI comparison
+2026-12-02 18:47:54,768 | INFO    | [tool_start] Tool call started: Web Search - Agentic AI comparison (attempt 1 of 3)
+2026-12-02 18:47:54,768 | WARNING | [error_detected] Tool error detected: ConnectionError: Simulated network outage (sample 3 TEST SIMULATION, not a real failure)
+2026-12-02 18:47:54,768 | INFO    | [error_recorded] Error recorded for Web Search - Agentic AI comparison (attempt 1)
+2026-12-02 18:47:54,768 | INFO    | [task_status] Task 3 Retrying: Search the web for: Agentic AI comparison - Retry initiated for Web Search - Agentic AI comparison (retry 1 of 2)
+2026-12-02 18:47:54,768 | INFO    | [retry] Retry initiated for Web Search - Agentic AI comparison (retry 1 of 2)
+2026-12-02 18:47:54,968 | INFO    | [tool_start] Tool call started: Web Search - Agentic AI comparison (attempt 2 of 3)
+2026-12-02 18:47:54,969 | WARNING | [error_detected] Tool error detected: ConnectionError: Simulated network outage (sample 3 TEST SIMULATION, not a real failure)
+2026-12-02 18:47:54,969 | INFO    | [error_recorded] Error recorded for Web Search - Agentic AI comparison (attempt 2)
+2026-12-02 18:47:54,969 | INFO    | [task_status] Task 3 Retrying: Search the web for: Agentic AI comparison - Retry initiated for Web Search - Agentic AI comparison (retry 2 of 2)
+2026-12-02 18:47:54,969 | INFO    | [retry] Retry initiated for Web Search - Agentic AI comparison (retry 2 of 2)
+2026-12-02 18:47:55,170 | INFO    | [tool_start] Tool call started: Web Search - Agentic AI comparison (attempt 3 of 3)
+2026-12-02 18:47:55,170 | WARNING | [error_detected] Tool error detected: ConnectionError: Simulated network outage (sample 3 TEST SIMULATION, not a real failure)
+2026-12-02 18:47:55,170 | INFO    | [error_recorded] Error recorded for Web Search - Agentic AI comparison (attempt 3)
+2026-12-02 18:47:55,170 | WARNING | [gave_up] Retry limit reached (2 retries), giving up: Web Search - Agentic AI comparison
+2026-12-02 18:47:55,171 | WARNING | [agent_continued] Agent continued with remaining tasks after Web Search failed.
+2026-12-02 18:47:55,171 | INFO    | [tool_update] Web Search: Failed
+2026-12-02 18:47:55,171 | ERROR   | [task_status] Task 3 Failed: Search the web for: Agentic AI comparison - Simulated network outage (sample 3 TEST SIMULATION, not a real failure)
+2026-12-02 18:47:55,171 | INFO    | [task_status] Task 4 Running: Collect and validate the search results (remove duplicates)
+2026-12-02 18:47:55,171 | INFO    | [task_status] Task 4 Completed: Collect and validate the search results (remove duplicates) - 5 unique valid sources (0 duplicate URLs removed, 0 invalid skipped)
+2026-12-02 18:47:55,171 | INFO    | [task_status] Task 5 Running: Run calculations on the collected results (source diversity, years mentioned)
+2026-12-02 18:47:55,171 | INFO    | [tool_start] Tool call started: Calculator - Source diversity (% of sources from different websites): (4 / 5) * 100 (attempt 1 of 3)
+2026-12-02 18:47:55,171 | INFO    | [tool_success] Tool call successful: Calculator - Source diversity (% of sources from different websites): (4 / 5) * 100 (attempt 1)
+2026-12-02 18:47:55,171 | INFO    | [tool_update] Calculator: Success
+2026-12-02 18:47:55,171 | INFO    | [tool_start] Tool call started: Calculator - Average year mentioned in titles/snippets (7 mentions): (2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026) / 7 (attempt 1 of 3)
+2026-12-02 18:47:55,171 | INFO    | [tool_success] Tool call successful: Calculator - Average year mentioned in titles/snippets (7 mentions): (2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026) / 7 (attempt 1)
+2026-12-02 18:47:55,172 | INFO    | [tool_update] Calculator: Success
+2026-12-02 18:47:55,172 | INFO    | [task_status] Task 5 Completed: Run calculations on the collected results (source diversity, years mentioned) - 2 calculation(s) completed
+2026-12-02 18:47:55,172 | INFO    | [task_status] Task 6 Running: Analyze and summarize the top 3 findings and compare them
+2026-12-02 18:47:55,172 | INFO    | [task_status] Task 6 Completed: Analyze and summarize the top 3 findings and compare them - 3 findings, summary mode: fallback
+2026-12-02 18:47:55,172 | INFO    | [task_status] Task 7 Running: Generate the structured research report
+2026-12-02 18:47:55,172 | INFO    | [task_status] Task 7 Completed: Generate the structured research report - Report generated
+2026-12-02 18:47:55,172 | INFO    | [task_status] Task 8 Running: Save the report as JSON and Markdown
+2026-12-02 18:47:55,172 | INFO    | [tool_start] Tool call started: File Writer - Save report 'report_20261202_184746_909' as JSON and Markdown (attempt 1 of 3)
+2026-12-02 18:47:55,175 | INFO    | [tool_success] Tool call successful: File Writer - Save report 'report_20261202_184746_909' as JSON and Markdown (attempt 1)
+2026-12-02 18:47:55,175 | INFO    | [tool_update] File Writer: Success
+2026-12-02 18:47:55,175 | INFO    | [task_status] Task 8 Completed: Save the report as JSON and Markdown - D:\Downloads\ResearchPilot-AI\ResearchPilot-AI\samples\reports\report_20261202_184746_909.json, D:\Downloads\ResearchPilot-AI\ResearchPilot-AI\samples\reports\report_20261202_184746_909.md
+2026-12-02 18:47:55,178 | INFO    | [execution_finished] Execution finished with status: Partial

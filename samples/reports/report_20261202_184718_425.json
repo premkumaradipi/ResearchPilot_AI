@@ -1,0 +1,227 @@
+{
+  "project": "ResearchPilot AI",
+  "research_topic": "Agentic AI",
+  "user_goal": "Research the latest developments in Agentic AI, identify the top three important developments, compare them, and generate a report with reliable source links.",
+  "run_id": "20261202_184718_425",
+  "execution_status": "Completed",
+  "summary_mode": "fallback",
+  "plan": [
+    {
+      "step": 1,
+      "task": "Understand the research topic: Agentic AI",
+      "status": "Completed",
+      "detail": "Topic: Agentic AI"
+    },
+    {
+      "step": 2,
+      "task": "Search the web for: Agentic AI latest developments",
+      "status": "Completed",
+      "detail": "5 results"
+    },
+    {
+      "step": 3,
+      "task": "Search the web for: Agentic AI comparison",
+      "status": "Completed",
+      "detail": "5 results"
+    },
+    {
+      "step": 4,
+      "task": "Collect and validate the search results (remove duplicates)",
+      "status": "Completed",
+      "detail": "10 unique valid sources (0 duplicate URLs removed, 0 invalid skipped)"
+    },
+    {
+      "step": 5,
+      "task": "Run calculations on the collected results (source diversity, years mentioned)",
+      "status": "Completed",
+      "detail": "2 calculation(s) completed"
+    },
+    {
+      "step": 6,
+      "task": "Analyze and summarize the top 3 findings and compare them",
+      "status": "Completed",
+      "detail": "3 findings, summary mode: fallback"
+    },
+    {
+      "step": 7,
+      "task": "Generate the structured research report",
+      "status": "Completed",
+      "detail": "Report generated"
+    },
+    {
+      "step": 8,
+      "task": "Save the report as JSON and Markdown",
+      "status": "Completed",
+      "detail": "D:\\Downloads\\ResearchPilot-AI\\ResearchPilot-AI\\samples\\reports\\report_20261202_184718_425.json, D:\\Downloads\\ResearchPilot-AI\\ResearchPilot-AI\\samples\\reports\\report_20261202_184718_425.md"
+    }
+  ],
+  "executive_summary": {
+    "text": "ResearchPilot searched the web with 2 queries and collected 10 unique sources about 'Agentic AI'. The top 3 results ranked by keyword relevance are: 1. Latest AI developments 2026: Models, agentic AI, infrastructure (netguru.com); 2. Agentic AI Models: The Latest Developments and News (crescendo.ai); 3. 10+ Agentic AI Trends and Examples (aimultiple.com). This summary is generated automatically from search-result snippets and has not been independently verified.",
+    "type": "agent-generated summary"
+  },
+  "findings": [
+    {
+      "rank": 1,
+      "title": "Latest AI developments 2026: Models, agentic AI, infrastructure",
+      "url": "https://www.netguru.com/blog/latest-ai-developments-2026",
+      "domain": "netguru.com",
+      "source_snippet": "Aug 20, 2026 · The latest AI developments this week are Anthropic's agentic AI tool-use update and OpenAI's model routing refinement, both shipped days after August's earlier releases.",
+      "agent_summary": "Aug 20, 2026 · The latest AI developments this week are Anthropic's agentic AI tool-use update and OpenAI's model routing refinement, both shipped days after August's earlier releases.",
+      "found_by_queries": [
+        "Agentic AI latest developments"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Agentic AI Models: The Latest Developments and News",
+      "url": "https://www.crescendo.ai/blog/agentic-ai-models",
+      "domain": "crescendo.ai",
+      "source_snippet": "Apr 17, 2026 · New versions, new capabilities, and new players are emerging every few weeks. This page tracks the 12 most prominent agentic AI models, their version history, and the latest developments from each.",
+      "agent_summary": "Apr 17, 2026 · New versions, new capabilities, and new players are emerging every few weeks.",
+      "found_by_queries": [
+        "Agentic AI latest developments"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "10+ Agentic AI Trends and Examples",
+      "url": "https://aimultiple.com/agentic-ai-trends",
+      "domain": "aimultiple.com",
+      "source_snippet": "May 20, 2026 · We reviewed and compared Agentic AI trends from several major industry reports, benchmarks, and vendor disclosures. The sources point out that the future of agentic AI is about integrating AI deeply and transforming business approaches by restructuring current frameworks.",
+      "agent_summary": "May 20, 2026 · We reviewed and compared Agentic AI trends from several major industry reports, benchmarks, and vendor disclosures.",
+      "found_by_queries": [
+        "Agentic AI latest developments"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Latest AI developments 2026: Models, agentic AI, infrastructure",
+      "url": "https://www.netguru.com/blog/latest-ai-developments-2026",
+      "domain": "netguru.com"
+    },
+    {
+      "title": "Agentic AI Models: The Latest Developments and News",
+      "url": "https://www.crescendo.ai/blog/agentic-ai-models",
+      "domain": "crescendo.ai"
+    },
+    {
+      "title": "10+ Agentic AI Trends and Examples",
+      "url": "https://aimultiple.com/agentic-ai-trends",
+      "domain": "aimultiple.com"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Source diversity (% of sources from different websites)",
+      "expression": "(9 / 10) * 100",
+      "result": 90.0,
+      "type": "calculation"
+    },
+    {
+      "label": "Average year mentioned in titles/snippets (11 mentions)",
+      "expression": "(2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026) / 11",
+      "result": 2026.0,
+      "type": "calculation"
+    }
+  ],
+  "analysis": [
+    "Finding 1 (netguru.com): Aug 20, 2026 · The latest AI developments this week are Anthropic's agentic AI tool-use update and OpenAI's model routing refinement, both shipped days after August's earlier releases.",
+    "Finding 2 (crescendo.ai): Apr 17, 2026 · New versions, new capabilities, and new players are emerging every few weeks.",
+    "Finding 3 (aimultiple.com): May 20, 2026 · We reviewed and compared Agentic AI trends from several major industry reports, benchmarks, and vendor disclosures.",
+    "The 3 compared findings come from 3 different websites.",
+    "Calculation - Source diversity (% of sources from different websites): 90.0",
+    "Calculation - Average year mentioned in titles/snippets (11 mentions): 2026.0",
+    "Analysis is extractive: it restates search snippets and does not add outside facts."
+  ],
+  "tool_execution_summary": [
+    {
+      "tool": "Web Search",
+      "input": "Agentic AI latest developments",
+      "status": "Success (after retry)",
+      "attempts": 2,
+      "result": "5 search results collected",
+      "error": "",
+      "simulated_failure": true,
+      "task": "Search the web for: Agentic AI latest developments"
+    },
+    {
+      "tool": "Web Search",
+      "input": "Agentic AI comparison",
+      "status": "Success (after retry)",
+      "attempts": 3,
+      "result": "5 search results collected",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Search the web for: Agentic AI comparison"
+    },
+    {
+      "tool": "Calculator",
+      "input": "Source diversity (% of sources from different websites): (9 / 10) * 100",
+      "status": "Success",
+      "attempts": 1,
+      "result": "90.0",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Run calculations on the collected results (source diversity, years mentioned)"
+    },
+    {
+      "tool": "Calculator",
+      "input": "Average year mentioned in titles/snippets (11 mentions): (2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026 + 2026) ...",
+      "status": "Success",
+      "attempts": 1,
+      "result": "2026.0",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Run calculations on the collected results (source diversity, years mentioned)"
+    },
+    {
+      "tool": "File Writer",
+      "input": "Save report 'report_20261202_184718_425' as JSON and Markdown",
+      "status": "Success",
+      "attempts": 1,
+      "result": "D:\\Downloads\\ResearchPilot-AI\\ResearchPilot-AI\\samples\\reports\\report_20261202_184718_425.json, D:\\Downloads\\ResearchPilot-AI\\ResearchPilot-AI\\samples\\reports\\report_20261202_184718_425.md",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Save the report as JSON and Markdown"
+    }
+  ],
+  "errors": [
+    {
+      "tool": "Web Search",
+      "attempt": 1,
+      "error_type": "SimulatedTimeoutError",
+      "error": "[TEST SIMULATION] Simulated timeout injected by 'Enable Demo Failure Test'. This is not a real service failure.",
+      "simulated": true
+    },
+    {
+      "tool": "Web Search",
+      "attempt": 1,
+      "error_type": "SearchError",
+      "error": "DuckDuckGo search failed: error decoding response body > request or response body error > operation timed out",
+      "simulated": false
+    },
+    {
+      "tool": "Web Search",
+      "attempt": 2,
+      "error_type": "SearchError",
+      "error": "DuckDuckGo search failed: No results found.",
+      "simulated": false
+    }
+  ],
+  "recovery_actions": [
+    {
+      "tool": "Web Search",
+      "action": "Web Search succeeded on attempt 2 after 1 failed attempt(s)."
+    },
+    {
+      "tool": "Web Search",
+      "action": "Web Search succeeded on attempt 3 after 2 failed attempt(s)."
+    }
+  ],
+  "saved_files": {
+    "json": "D:\\Downloads\\ResearchPilot-AI\\ResearchPilot-AI\\samples\\reports\\report_20261202_184718_425.json",
+    "markdown": "D:\\Downloads\\ResearchPilot-AI\\ResearchPilot-AI\\samples\\reports\\report_20261202_184718_425.md"
+  },
+  "report_generated_at": "2026-12-02T18:47:46+05:30"
+}

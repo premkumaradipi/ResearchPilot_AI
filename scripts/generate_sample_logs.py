@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from agent import ResearchAgent  # noqa: E402
+from tools import duckduckgo_search  # noqa: E402
 
 SAMPLES_DIR = ROOT / "samples"
 GOAL = "Research the latest developments in Agentic AI, identify the top three important developments, compare them, and generate a report with reliable source links."
@@ -43,6 +44,13 @@ def outage_for_second_query(query: str, max_results: int) -> list[dict]:
     if "comparison" in query or "key trends" in query:
         raise ConnectionError("Synthetic network outage (sample 3 simulation)")
     return synthetic_search(query, max_results)
+
+
+def live_with_simulated_outage(query: str, max_results: int) -> list[dict]:
+    """LIVE search for the first query; the second query fails on purpose (test simulation)."""
+    if "comparison" in query or "key trends" in query:
+        raise ConnectionError("Simulated network outage (sample 3 TEST SIMULATION, not a real failure)")
+    return duckduckgo_search(query, max_results)
 
 
 def render_transcript(title: str, note: str, agent: ResearchAgent, goal: str, mode_label: str) -> str:
@@ -82,20 +90,25 @@ def main() -> None:
     mode_label = "LIVE web search run" if live else "SYNTHETIC search data - the real agent code ran, but the search results are fake placeholders"
     note = ("Produced by running scripts/generate_sample_logs.py --live."
             if live else "Produced by running scripts/generate_sample_logs.py. Search results are synthetic (example.com) so the run is repeatable offline; they are not real research findings.")
+    mode3 = ("LIVE search for the first query. The second query's failure is a SIMULATED outage (test simulation, not a real failure)"
+             if live else mode_label)
+    note3 = ("Produced by running scripts/generate_sample_logs.py --live. The simulated outage makes the second search fail on purpose so the partial-report path is shown."
+             if live else note)
 
     scenarios = [
-        ("sample_1_success.md", "Sample 1: Successful research execution", dict(search_fn=None if live else synthetic_search)),
+        ("sample_1_success.md", "Sample 1: Successful research execution",
+         dict(search_fn=None if live else synthetic_search), mode_label, note),
         ("sample_2_simulated_timeout_recovery.md", "Sample 2: Simulated timeout and successful recovery",
-         dict(search_fn=None if live else synthetic_search, demo_failure=True)),
+         dict(search_fn=None if live else synthetic_search, demo_failure=True), mode_label, note),
         ("sample_3_partial_report.md", "Sample 3: Tool failures and a partial report",
-         dict(search_fn=None if live else outage_for_second_query)),
+         dict(search_fn=live_with_simulated_outage if live else outage_for_second_query), mode3, note3),
     ]
     SAMPLES_DIR.mkdir(exist_ok=True)
-    for filename, title, options in scenarios:
+    for filename, title, options, label, scenario_note in scenarios:
         agent = ResearchAgent(GOAL, reports_dir=SAMPLES_DIR / "reports", logs_dir=SAMPLES_DIR / "logs", retry_delay=0.2, **options)
         agent.prepare()
         agent.execute()
-        text = render_transcript(title, note, agent, GOAL, mode_label)
+        text = render_transcript(title, scenario_note, agent, GOAL, label)
         (SAMPLES_DIR / filename).write_text(text, encoding="utf-8")
         print(f"{filename}: {agent.status}")
 
