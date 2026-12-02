@@ -1,0 +1,223 @@
+{
+  "project": "ResearchPilot AI",
+  "research_topic": "Agentic AI",
+  "user_goal": "Research the latest developments in Agentic AI, identify the top three important developments, compare them, and generate a report with reliable source links.",
+  "run_id": "20261202_180712_535",
+  "execution_status": "Partial",
+  "summary_mode": "fallback",
+  "plan": [
+    {
+      "step": 1,
+      "task": "Understand the research topic: Agentic AI",
+      "status": "Completed",
+      "detail": "Topic: Agentic AI"
+    },
+    {
+      "step": 2,
+      "task": "Search the web for: Agentic AI latest developments",
+      "status": "Completed",
+      "detail": "4 results"
+    },
+    {
+      "step": 3,
+      "task": "Search the web for: Agentic AI comparison",
+      "status": "Failed",
+      "detail": "Synthetic network outage (sample 3 simulation)"
+    },
+    {
+      "step": 4,
+      "task": "Collect and validate the search results (remove duplicates)",
+      "status": "Completed",
+      "detail": "3 unique valid sources (1 duplicate URLs removed, 0 invalid skipped)"
+    },
+    {
+      "step": 5,
+      "task": "Run calculations on the collected results (source diversity, years mentioned)",
+      "status": "Completed",
+      "detail": "2 calculation(s) completed"
+    },
+    {
+      "step": 6,
+      "task": "Analyze and summarize the top 3 findings and compare them",
+      "status": "Completed",
+      "detail": "3 findings, summary mode: fallback"
+    },
+    {
+      "step": 7,
+      "task": "Generate the structured research report",
+      "status": "Completed",
+      "detail": "Report generated"
+    },
+    {
+      "step": 8,
+      "task": "Save the report as JSON and Markdown",
+      "status": "Completed",
+      "detail": "/home/claude/ResearchPilot-AI/samples/reports/report_20261202_180712_535.json, /home/claude/ResearchPilot-AI/samples/reports/report_20261202_180712_535.md"
+    }
+  ],
+  "executive_summary": {
+    "text": "ResearchPilot searched the web with 1 queries and collected 3 unique sources about 'Agentic AI'. The top 3 results ranked by keyword relevance are: 1. Synthetic result A about agentic AI (2026) (example.com); 2. Synthetic result B: agentic AI tool use (example.org); 3. Synthetic result C for query 'Agentic AI latest developments' (example.net). This summary is generated automatically from search-result snippets and has not been independently verified.",
+    "type": "agent-generated summary"
+  },
+  "findings": [
+    {
+      "rank": 1,
+      "title": "Synthetic result A about agentic AI (2026)",
+      "url": "https://example.com/synthetic-a",
+      "domain": "example.com",
+      "source_snippet": "Synthetic snippet A describes agentic AI planning in 2026. It is placeholder text.",
+      "agent_summary": "Synthetic snippet A describes agentic AI planning in 2026.",
+      "found_by_queries": [
+        "Agentic AI latest developments"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Synthetic result B: agentic AI tool use",
+      "url": "https://example.org/synthetic-b",
+      "domain": "example.org",
+      "source_snippet": "Synthetic snippet B describes tool use in 2025. It is placeholder text.",
+      "agent_summary": "Synthetic snippet B describes tool use in 2025.",
+      "found_by_queries": [
+        "Agentic AI latest developments"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Synthetic result C for query 'Agentic AI latest developments'",
+      "url": "https://example.net/855",
+      "domain": "example.net",
+      "source_snippet": "Synthetic snippet C. It is placeholder text.",
+      "agent_summary": "Synthetic snippet C.",
+      "found_by_queries": [
+        "Agentic AI latest developments"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Synthetic result A about agentic AI (2026)",
+      "url": "https://example.com/synthetic-a",
+      "domain": "example.com"
+    },
+    {
+      "title": "Synthetic result B: agentic AI tool use",
+      "url": "https://example.org/synthetic-b",
+      "domain": "example.org"
+    },
+    {
+      "title": "Synthetic result C for query 'Agentic AI latest developments'",
+      "url": "https://example.net/855",
+      "domain": "example.net"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Source diversity (% of sources from different websites)",
+      "expression": "(3 / 3) * 100",
+      "result": 100.0,
+      "type": "calculation"
+    },
+    {
+      "label": "Average year mentioned in titles/snippets (3 mentions)",
+      "expression": "(2026 + 2026 + 2025) / 3",
+      "result": 2025.67,
+      "type": "calculation"
+    }
+  ],
+  "analysis": [
+    "Finding 1 (example.com): Synthetic snippet A describes agentic AI planning in 2026.",
+    "Finding 2 (example.org): Synthetic snippet B describes tool use in 2025.",
+    "Finding 3 (example.net): Synthetic snippet C.",
+    "The 3 compared findings come from 3 different websites.",
+    "Calculation - Source diversity (% of sources from different websites): 100.0",
+    "Calculation - Average year mentioned in titles/snippets (3 mentions): 2025.67",
+    "Analysis is extractive: it restates search snippets and does not add outside facts."
+  ],
+  "tool_execution_summary": [
+    {
+      "tool": "Web Search",
+      "input": "Agentic AI latest developments",
+      "status": "Success",
+      "attempts": 1,
+      "result": "4 search results collected",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Search the web for: Agentic AI latest developments"
+    },
+    {
+      "tool": "Web Search",
+      "input": "Agentic AI comparison",
+      "status": "Failed",
+      "attempts": 3,
+      "result": "",
+      "error": "Synthetic network outage (sample 3 simulation)",
+      "simulated_failure": false,
+      "task": "Search the web for: Agentic AI comparison"
+    },
+    {
+      "tool": "Calculator",
+      "input": "Source diversity (% of sources from different websites): (3 / 3) * 100",
+      "status": "Success",
+      "attempts": 1,
+      "result": "100.0",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Run calculations on the collected results (source diversity, years mentioned)"
+    },
+    {
+      "tool": "Calculator",
+      "input": "Average year mentioned in titles/snippets (3 mentions): (2026 + 2026 + 2025) / 3",
+      "status": "Success",
+      "attempts": 1,
+      "result": "2025.67",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Run calculations on the collected results (source diversity, years mentioned)"
+    },
+    {
+      "tool": "File Writer",
+      "input": "Save report 'report_20261202_180712_535' as JSON and Markdown",
+      "status": "Success",
+      "attempts": 1,
+      "result": "/home/claude/ResearchPilot-AI/samples/reports/report_20261202_180712_535.json, /home/claude/ResearchPilot-AI/samples/reports/report_20261202_180712_535.md",
+      "error": "",
+      "simulated_failure": false,
+      "task": "Save the report as JSON and Markdown"
+    }
+  ],
+  "errors": [
+    {
+      "tool": "Web Search",
+      "attempt": 1,
+      "error_type": "ConnectionError",
+      "error": "Synthetic network outage (sample 3 simulation)",
+      "simulated": false
+    },
+    {
+      "tool": "Web Search",
+      "attempt": 2,
+      "error_type": "ConnectionError",
+      "error": "Synthetic network outage (sample 3 simulation)",
+      "simulated": false
+    },
+    {
+      "tool": "Web Search",
+      "attempt": 3,
+      "error_type": "ConnectionError",
+      "error": "Synthetic network outage (sample 3 simulation)",
+      "simulated": false
+    }
+  ],
+  "recovery_actions": [
+    {
+      "tool": "Web Search",
+      "action": "Web Search failed after 3 attempt(s); the agent continued with the remaining tasks."
+    }
+  ],
+  "saved_files": {
+    "json": "/home/claude/ResearchPilot-AI/samples/reports/report_20261202_180712_535.json",
+    "markdown": "/home/claude/ResearchPilot-AI/samples/reports/report_20261202_180712_535.md"
+  },
+  "report_generated_at": "2026-12-02T18:07:12+05:30"
+}

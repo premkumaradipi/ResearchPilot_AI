@@ -1,0 +1,45 @@
+%% ResearchPilot AI - architecture of the implemented code.
+%% Solid arrows = normal execution flow. Dashed arrows = retries, feedback, logging.
+%% Export to PNG:  npx -p @mermaid-js/mermaid-cli mmdc -i architecture.mmd -o architecture.png -s 2
+flowchart TD
+    User([User]) --> UI["Streamlit Web Interface (app.py)\nor CLI (main.py)"]
+    UI --> Controller["Main Agent Controller\n(agent.py: ResearchAgent)"]
+    Controller --> Interpreter["Goal Interpreter\n(planner.py)"]
+    Interpreter --> Planner["Task Planner\n(planner.py)"]
+    Planner -- "plan shown before execution" --> UI
+    Planner --> Executor["Execution Manager + task status tracking\n(agent.py)"]
+    Executor -- "step progress" --> UI
+    Executor --> ToolMgr["Tool Manager\n(tools.py: ToolManager)"]
+
+    subgraph Tools["Tools (tools.py)"]
+        Search["Web Search Tool\n(DuckDuckGo, live)"]
+        Calc["Calculator Tool\n(safe AST arithmetic)"]
+        Writer["File Writer Tool\n(JSON + Markdown)"]
+    end
+    ToolMgr --> Search
+    ToolMgr --> Calc
+    ToolMgr --> Writer
+    Search <--> DDG[("DuckDuckGo\nexternal service")]
+
+    Search --> Collector["Research Result Collector\nvalidate + remove duplicate URLs\n(tools.py)"]
+    Calc --> Collector
+    Collector --> Analysis["Findings, summary and analysis\n(report_generator.py)\nrule-based, optional LLM"]
+    Analysis --> ReportGen["Report Generator\n(report_generator.py)"]
+    ReportGen --> Writer
+    Writer --> Files[("reports/\nJSON + Markdown")]
+    ReportGen -- "final report + execution summary" --> UI
+
+    ToolMgr -. "tool failure / timeout / empty result" .-> ErrH["Error Handler\n(error_handler.py)\nmax 2 retries"]
+    ErrH -. "retry call" .-> ToolMgr
+    ErrH -. "gave up: task Failed, agent continues, partial report" .-> Executor
+    Demo["Demo Failure Test\n(simulated timeout, first call only)"] -. "inject" .-> ToolMgr
+
+    Controller -. "log events" .-> Logger["Logger\n(logger_config.py)"]
+    Executor -. "task status, tool calls" .-> Logger
+    ErrH -. "errors, retries" .-> Logger
+    Logger -.-> Logs[("logs/\nrun_*.log")]
+
+    classDef support fill:#fdf5f3,stroke:#b03a2e,color:#222;
+    classDef store fill:#eeeeee,stroke:#555,color:#222;
+    class ErrH,Demo support;
+    class Files,Logs,DDG store;
